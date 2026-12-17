@@ -1,11 +1,5 @@
 {
   "permissions": {
-    "allow": [
-      "Edit(**)",
-      "Write(**)",
-      "Edit(.claude/**)",
-      "Write(.claude/**)",
-      "Bash(git push*)"
-    ]
+    "allow": []
   }
 }
